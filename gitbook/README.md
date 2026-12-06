@@ -1,6 +1,6 @@
 # EmbodiedCN Field Guide
 
-The directory covers 133 humanoid model records, 254 configurations, 31 manufacturers and research organizations, and 13 developer resources.
+The directory covers 402 humanoid model records, 593 configurations, 153 manufacturers and research organizations, and 12 developer resources.
 
 Follow the Unitree G1 and DR02 examples to choose an edition, interpret its specifications and find a development resource.
 

@@ -12,4 +12,3 @@
 - [LimX Humanoid Description](https://github.com/limxdynamics/humanoid-description) · limxdynamics
 - [Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) · lite.berkeley-humanoid.org
 - [AgiBot X1 Hardware](https://github.com/AgibotTech/agibot_x1_hardware) · AgibotTech
-- [R1 Pro Hardware Manual](https://docs.galaxea-ai.com/Guide/R1Pro/hardware_introduction/R1Pro_Hardware_Introduction/) · 星海图

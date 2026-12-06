@@ -11,6 +11,4 @@
 * [Unitree G1](models/unitree-g1.md)
 * [DEEP Robotics DR02](models/deep-robotics-dr02.md)
 * [UBTECH Robotics Walker S2](models/ubtech-robotics-walker-s2.md)
-* [Galaxea R1 Pro](models/galaxea-r1-pro.md)
-* [Astribot S1](models/astribot-s1.md)
 * [XPENG IRON](models/xpeng-iron-2026.md)

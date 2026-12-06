@@ -1,6 +1,6 @@
 site_name: EmbodiedCN Reference
-site_description: The directory covers 133 humanoid model records, 254 configurations,
-  31 manufacturers and research organizations, and 13 developer resources.
+site_description: The directory covers 402 humanoid model records, 593 configurations,
+  153 manufacturers and research organizations, and 12 developer resources.
 theme:
   name: material
   language: en
@@ -17,6 +17,4 @@ nav:
 - Unitree G1: models/unitree-g1.md
 - DEEP Robotics DR02: models/deep-robotics-dr02.md
 - UBTECH Robotics Walker S2: models/ubtech-robotics-walker-s2.md
-- Galaxea R1 Pro: models/galaxea-r1-pro.md
-- Astribot S1: models/astribot-s1.md
 - XPENG IRON: models/xpeng-iron-2026.md
